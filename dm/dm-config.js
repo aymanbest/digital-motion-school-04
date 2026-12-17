@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"school-04","name":"Saylo","niche":{"en":"Schools & training","fr":"Écoles & formation","ar":"المدارس والتكوين"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
