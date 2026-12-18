@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/saylo/
-  Source: https://github.com/8bsite/language-school-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saylo — a speaking-first language school in Leeds · Demo by Digital Motion</title>
 <meta name="description" content="Saylo is a language school in Leeds where every class is a conversation: groups of six, teachers who grew up with the language, eight languages, evening classes and Friday clubs.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Saylo — a speaking-first language school in Leeds">
 <meta property="og:description" content="Saylo is a language school in Leeds where every class is a conversation: groups of six, teachers who grew up with the language, eight languages, evening classes and Friday clubs.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2" as="font" type="font/woff2" crossorigin>
@@ -108,10 +101,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #ffffff;
@@ -135,7 +128,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 119.8%; ascent-override: 83.5%; descent-override: 25.1%; line-gap-override: 0%; }
 @font-face { font-family: "Gabarito Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 97.4%; ascent-override: 96.5%; descent-override: 26.7%; line-gap-override: 0%; }
@@ -155,12 +148,12 @@ button { font: inherit; color: inherit; }
 .skip-link:focus-visible { top: 16px; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-2); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-stretch: 150%; font-size: clamp(38px, 5.5vw, 80px); font-weight: 800; line-height: 1.06; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
@@ -217,18 +210,18 @@ button { font: inherit; color: inherit; }
 .m-shape-6 { display: block; aspect-ratio: 1; border-radius: var(--radius-1); border: solid currentColor; border-width: clamp(8px, 1.6vw, 18px); background: transparent; }
 }
 </style>
-<style data-8b-part="layout">
+<style data-site-part="layout">
 @layer layout {
 .wrap { width: 100%; max-width: calc(1240px + 2 * var(--space-2)); margin-inline: auto; padding-inline: var(--space-2); }
 }
 </style>
-<style data-8b-part="section:navigation">
+<style data-site-part="section:navigation">
 @layer sections {
 #navigation { position: fixed; inset: 0 0 auto 0; z-index: 20; pointer-events: none; transition: transform .45s cubic-bezier(.65, 0, .25, 1); }
 #navigation .nav-bar { pointer-events: auto; display: flex; align-items: center; gap: 24px; width: 100%; max-width: calc(1240px + 2 * var(--space-2)); margin: 0 auto; padding: 20px var(--space-2); position: relative; }
 #navigation .nav-bar::before { content: ""; position: absolute; inset: 8px max(8px, calc(var(--space-2) - 20px)); z-index: -1; border-radius: var(--radius-1); background: var(--color-1); box-shadow: var(--shadow-1); opacity: 0; transition: opacity .35s ease; }
 :root #navigation:where(#navigation:has(> .navigation-mark-1):has(> .navigation-mark-1.is-in)) .nav-bar::before { opacity: 1; }
-:root #navigation:where(#navigation[data-8b-hidden]) { transform: translateY(-110%); }
+:root #navigation:where(#navigation[data-site-hidden]) { transform: translateY(-110%); }
 #navigation .nav-logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--color-2); margin-right: auto; }
 #navigation .nav-logo__mark { display: inline-flex; align-items: center; justify-content: center; gap: 2.5px; width: 30px; height: 30px; border-radius: 50%; background: var(--color-5); }
 #navigation .nav-logo__mark i { display: block; width: 3.5px; border-radius: 2px; background: var(--color-2); }
@@ -259,7 +252,7 @@ button { font: inherit; color: inherit; }
 </style>
 
 
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { padding: 64px 0 40px; }
 #footer .foot-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; padding-bottom: 28px; border-bottom: 1.5px solid var(--color-11); }
@@ -283,7 +276,7 @@ button { font: inherit; color: inherit; }
 </style>
 
 
-<style data-8b-part="section:languages">
+<style data-site-part="section:languages">
 @layer sections {
 #languages { padding: var(--space-1) 0; }
 #languages .lg-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: clamp(32px, 4vw, 48px); }
@@ -333,7 +326,7 @@ button { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:levels">
+<style data-site-part="section:levels">
 @layer sections {
 #levels { padding: var(--space-1) 0; }
 #levels .lv-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: clamp(40px, 5vw, 64px); }
@@ -357,7 +350,7 @@ button { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:week">
+<style data-site-part="section:week">
 @layer sections {
 #week { padding: calc(var(--space-1) * 0.6) 0 var(--space-1); }
 #week .wk-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.5fr); gap: 48px; align-items: start; }
@@ -381,7 +374,7 @@ button { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:trial">
+<style data-site-part="section:trial">
 @layer sections {
 #trial { padding: calc(var(--space-1) * 0.5) 0 var(--space-1); }
 #trial .tr-panel { position: relative; overflow: clip; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(28px, 4vw, 64px); align-items: center; padding: clamp(28px, 5vw, 72px); border-radius: var(--radius-2); background: var(--color-2); color: var(--color-1); }
@@ -412,7 +405,7 @@ button { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:prices">
+<style data-site-part="section:prices">
 @layer sections {
 #prices { padding: calc(var(--space-1) * 0.4) 0 var(--space-1); }
 #prices .pr-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: clamp(32px, 4vw, 48px); }
@@ -441,7 +434,7 @@ button { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:overheard">
+<style data-site-part="section:overheard">
 @layer sections {
 #overheard { padding: var(--space-1) 0; }
 #overheard .oh-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr); gap: 48px; align-items: start; }
@@ -473,7 +466,7 @@ button { font: inherit; color: inherit; }
 #overheard .oh-stage-room { display: contents; }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { padding: calc(var(--space-1) * 0.6) 0 var(--space-1); }
 #faq .fq-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr); gap: 48px; align-items: start; }
@@ -495,7 +488,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 899.98px) { #faq .fq-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { padding: calc(var(--space-1) * 0.4) 0 calc(var(--space-1) * 0.6); }
 #contact .ct-bubble { position: relative; isolation: isolate; display: grid; justify-items: center; gap: 32px; padding: clamp(56px, 8vw, 110px) clamp(22px, 7vw, 120px); text-align: center; }
@@ -517,27 +510,27 @@ button { font: inherit; color: inherit; }
 @media (max-width: 479.98px) { #contact .ct-details { grid-template-columns: minmax(0, 1fr); } }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.8%, 0.4693 11%, 0.5482 13.3%, 0.621 15.6%, 0.6879 17.9%, 0.7491 20.2%, 0.8071 22.6%, 0.8594 25%, 0.908 27.5%, 0.951 30%, 0.9886 32.5%, 1.0223 35.1%, 1.0508 37.7%, 1.072 40%, 1.0896 42.3%, 1.1043 44.7%, 1.116 47.2%, 1.1242 49.7%, 1.1295 52.3%, 1.1316 54.9%, 1.1308 57.7%, 1.1233 62.4%, 1.1076 67.7%, 1.088 72.7%, 1.0377 84.3%, 1.017 90%, 1.0043 95.2%, 1.0011 97.6%, 1); }
-[data-8b-motion~="rise"] { animation-name: motion-rise-translate, motion-rise-opacity, motion-rise-visibility; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out), var(--ease-power3-out), linear; animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rise"].is-in { animation-play-state: running; }
-[data-8b-motion~="pop"] { animation-name: motion-pop-scale, motion-pop-rotate; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-616f6c); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="pop"].is-in { animation-play-state: running; }
-[data-8b-motion~="inkFill"] { view-timeline: --motion-inkfill block; view-timeline-inset: 0; }
-[data-8b-motion~="inkFill"] .m-text-5__tail .w { animation-name: motion-inkfill-m-text-5-tail-w-color; animation-timeline: --motion-inkfill; animation-range: cover calc(8.6957% * var(--i) + 15vh - 5.8261vh * var(--i)) cover calc(21.7391% + 8.6957% * var(--i) + 0.4348vh - 5.8261vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; display: inline-block; }
+[data-site-motion~="rise"] { animation-name: motion-rise-translate, motion-rise-opacity, motion-rise-visibility; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power3-out), var(--ease-power3-out), linear; animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rise"].is-in { animation-play-state: running; }
+[data-site-motion~="pop"] { animation-name: motion-pop-scale, motion-pop-rotate; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-616f6c); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="pop"].is-in { animation-play-state: running; }
+[data-site-motion~="inkFill"] { view-timeline: --motion-inkfill block; view-timeline-inset: 0; }
+[data-site-motion~="inkFill"] .m-text-5__tail .w { animation-name: motion-inkfill-m-text-5-tail-w-color; animation-timeline: --motion-inkfill; animation-range: cover calc(8.6957% * var(--i) + 15vh - 5.8261vh * var(--i)) cover calc(21.7391% + 8.6957% * var(--i) + 0.4348vh - 5.8261vh * var(--i)); animation-timing-function: linear; animation-fill-mode: both; display: inline-block; }
 @keyframes motion-rise-translate { 0% { translate: 0px 36px; } 100% { translate: 0px 0px; } }
 @keyframes motion-rise-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes motion-rise-visibility { 0% { visibility: hidden; } 0.002% { visibility: visible; animation-timing-function: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); } 100% { visibility: visible; } }
 @keyframes motion-pop-scale { 0% { scale: 0.3; } 100% { scale: 1; } }
 @keyframes motion-pop-rotate { 0% { rotate: -50deg; } 100% { rotate: 0deg; } }
 @keyframes motion-inkfill-m-text-5-tail-w-color { 0% { color: var(--color-10); } 100% { color: var(--color-2); } }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:languages-track" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:languages-track" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --languages-p { syntax: '<number>'; inherits: false; initial-value: 0; }
 @property --languages-q { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -555,7 +548,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:levels-meter" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:levels-meter" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --levels-span-m-tag-tx { syntax: '<number>'; inherits: true; initial-value: 0.0547; }
 @property --levels-span-m-tag-ty { syntax: '<number>'; inherits: true; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
@@ -582,7 +575,7 @@ html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 
 }
 }
 </style>
-<style data-8b-part="scene:trial-pile" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:trial-pile" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --trial-d { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -610,11 +603,11 @@ html { --ease-0f1274: linear(0, 0.004 2.3%, 0.016 4.6%, 0.035 6.8%, 0.0626 9.1%,
 #trial .tr-piece--rect { animation-name: trial-drop, trial-div-tr-piece-rotate-5; }
 #trial .tr-piece--star { animation-name: trial-drop, trial-div-tr-piece-rotate-6; }
 #trial .tr-piece--play { animation-name: trial-drop, trial-div-tr-piece-rotate-7; }
-#trial .tr-piece[data-8b-box~="trial-piece"] { translate: 0 calc((var(--trial-piece-y, 0px) + var(--trial-piece-h, 0px) - var(--trial-panel-y, 0px) + 40px) * (var(--trial-d) - 1)); }
+#trial .tr-piece[data-site-box~="trial-piece"] { translate: 0 calc((var(--trial-piece-y, 0px) + var(--trial-piece-h, 0px) - var(--trial-panel-y, 0px) + 40px) * (var(--trial-d) - 1)); }
 }
 }
 </style>
-<style data-8b-part="scene:overheard-thread" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:overheard-thread" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --overheard-c { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -655,7 +648,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:contact-bubble" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:contact-bubble" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.8%, 0.4693 11%, 0.5482 13.3%, 0.621 15.6%, 0.6879 17.9%, 0.7491 20.2%, 0.8071 22.6%, 0.8594 25%, 0.908 27.5%, 0.951 30%, 0.9886 32.5%, 1.0223 35.1%, 1.0508 37.7%, 1.072 40%, 1.0896 42.3%, 1.1043 44.7%, 1.116 47.2%, 1.1242 49.7%, 1.1295 52.3%, 1.1316 54.9%, 1.1308 57.7%, 1.1233 62.4%, 1.1076 67.7%, 1.088 72.7%, 1.0377 84.3%, 1.017 90%, 1.0043 95.2%, 1.0011 97.6%, 1); }
@@ -680,7 +673,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </svg>
 
 <!-- navigation: top bar: three-bar mark and wordmark, four links, a Book a free class button and a menu button on phones; a full-screen overlay -->
-<header id="navigation" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="112px">
+<header id="navigation" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="112px">
   <div class="nav-bar">
     <a class="nav-logo" href="#languages" aria-label="Saylo, back to the top">
       <span class="nav-logo__mark" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -713,7 +706,7 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
     </ul>
     <a class="m-btn" href="#trial"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
   </div>
-<span class="mark navigation-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 40px" aria-hidden="true" hidden></span></header>
+<span class="mark navigation-mark-1" data-site-motion="mark" data-site-enter="0% toggle" style="top: 40px" aria-hidden="true" hidden></span></header>
 
 <main id="main">
 
@@ -722,15 +715,15 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 
 
 <!-- languages: first screen: h1 "Eight languages, one front door", a short paragraph with a button, and a pinned sideways track of eight language panels with a greeting, a name, days and levels (animation: scene:languages-track) -->
-<section id="languages" data-8b-section="languages" aria-labelledby="languages-title">
+<section id="languages" data-site-section="languages" aria-labelledby="languages-title">
   <div class="lg-stage">
     <div class="wrap lg-head">
       <h1 class="m-text-3" id="languages-title">Eight languages, one front door</h1>
       <div class="lg-lead"><p class="m-text">Every language runs on weekday evenings, in the school and online. Start from nothing or from rusty, and come back for a second one.</p>
       <a class="m-btn" href="#trial"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
     </div>
-    <div class="lg-viewport" data-8b-box="languages-view@section">
-      <ul class="lg-track" data-8b-items data-8b-box="languages-track@section">
+    <div class="lg-viewport" data-site-box="languages-view@section">
+      <ul class="lg-track" data-site-items data-site-box="languages-track@section">
         <li class="lg-panel">
           <p class="m-text-8 lg-greet" lang="es" style="--len:6">¡Hola!</p>
           <h3 class="m-text-6">Spanish</h3>
@@ -793,35 +786,35 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- levels: five level bars rising like a voice meter, each with a code and a short text (demo: A1 First words to C1 Thinking in it) (animation: scene:levels-meter) -->
-<section id="levels" data-8b-section="levels" aria-labelledby="levels-title">
+<section id="levels" data-site-section="levels" aria-labelledby="levels-title">
   <div class="wrap">
     <div class="lv-head">
       <h2 class="m-text-3" id="levels-title">From hello to holding your own</h2>
       <p class="m-text">Five levels, each about ten weeks of evenings. Your free class tells us where you start; you move up when you can say the things on the next bar.</p>
     </div>
-    <ol class="lv-meter" data-8b-items data-8b-fixed="5">
+    <ol class="lv-meter" data-site-items data-site-fixed="5">
       <li class="lv-level" style="--levels-span-m-tag---levels-span-m-tag-tx-from: -23.3281; --levels-span-m-tag---levels-span-m-tag-tx-to: -23.3281; --levels-span-m-tag---levels-span-m-tag-ty-from: 0.22926">
-        <div class="lv-bar" style="--lv-step:1" data-8b-box="levels-m1@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">A1</span></div>
+        <div class="lv-bar" style="--lv-step:1" data-site-box="levels-m1@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">A1</span></div>
         <h3 class="m-text-6">First words</h3>
         <p class="m-text-7">Greet people, order, ask the way and spell your name.</p>
       </li>
       <li class="lv-level" style="--levels-span-m-tag---levels-span-m-tag-tx-from: -0.2109; --levels-span-m-tag---levels-span-m-tag-tx-to: -0.2109; --levels-span-m-tag---levels-span-m-tag-ty-from: 0.39137">
-        <div class="lv-bar" style="--lv-step:2" data-8b-box="levels-m2@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">A2</span></div>
+        <div class="lv-bar" style="--lv-step:2" data-site-box="levels-m2@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">A2</span></div>
         <h3 class="m-text-6">Getting by</h3>
         <p class="m-text-7">Talk about your week, book a room and sort out a mix-up.</p>
       </li>
       <li class="lv-level" style="--levels-span-m-tag---levels-span-m-tag-tx-from: -0.0547; --levels-span-m-tag---levels-span-m-tag-tx-to: -0.0547; --levels-span-m-tag---levels-span-m-tag-ty-from: 0.55347">
-        <div class="lv-bar" style="--lv-step:3" data-8b-box="levels-m3@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">B1</span></div>
+        <div class="lv-bar" style="--lv-step:3" data-site-box="levels-m3@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">B1</span></div>
         <h3 class="m-text-6">Holding a conversation</h3>
         <p class="m-text-7">Tell a story, give an opinion and follow a podcast.</p>
       </li>
       <li class="lv-level" style="--levels-span-m-tag---levels-span-m-tag-tx-from: -0.2266; --levels-span-m-tag---levels-span-m-tag-tx-to: -0.2266; --levels-span-m-tag---levels-span-m-tag-ty-from: 0.71789">
-        <div class="lv-bar" style="--lv-step:4" data-8b-box="levels-m4@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">B2</span></div>
+        <div class="lv-bar" style="--lv-step:4" data-site-box="levels-m4@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">B2</span></div>
         <h3 class="m-text-6">Arguing about films</h3>
         <p class="m-text-7">Disagree politely, explain why and land a small joke.</p>
       </li>
       <li class="lv-level" style="--levels-span-m-tag---levels-span-m-tag-tx-from: 0.0547; --levels-span-m-tag---levels-span-m-tag-tx-to: 0.0547; --levels-span-m-tag---levels-span-m-tag-ty-from: 0.88">
-        <div class="lv-bar" style="--lv-step:5" data-8b-box="levels-m5@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">C1</span></div>
+        <div class="lv-bar" style="--lv-step:5" data-site-box="levels-m5@section"><span class="lv-fill" aria-hidden="true"></span><span class="m-tag lv-code">C1</span></div>
         <h3 class="m-text-6">Thinking in it</h3>
         <p class="m-text-7">Work, negotiate and dream in it, and start missing English words.</p>
       </li>
@@ -830,96 +823,96 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- week: four rows for the week with a pill and text, two of them with photos (demo: evening classes, Friday conversation clubs, Saturday market walk, online) -->
-<section id="week" data-8b-section="week" aria-labelledby="week-title">
+<section id="week" data-site-section="week" aria-labelledby="week-title">
   <div class="wrap wk-grid">
-    <div class="wk-head" data-8b-motion="rise" data-8b-enter="90%">
+    <div class="wk-head" data-site-motion="rise" data-site-enter="90%">
       <h2 class="m-text-3" id="week-title">A week at Saylo</h2>
       <p class="m-text">Classes are only half of it. The rest of the week is for using what you learned somewhere that is not a classroom.</p>
     </div>
-    <ul class="wk-days" data-8b-items>
+    <ul class="wk-days" data-site-items>
       <li class="wk-day">
-        <span class="m-tag-2 wk-pill" data-8b-motion="pop" data-8b-enter="92%">Mon to Thu</span>
+        <span class="m-tag-2 wk-pill" data-site-motion="pop" data-site-enter="92%">Mon to Thu</span>
         <div class="wk-what"><h3 class="m-text-6">Evening classes</h3><p class="m-text">At 18:30 and 20:00, ninety minutes each, two evenings a week for ten weeks.</p></div>
       </li>
       <li class="wk-day">
-        <span class="m-tag-2 wk-pill" data-8b-motion="pop" data-8b-enter="92%">Friday</span>
+        <span class="m-tag-2 wk-pill" data-site-motion="pop" data-site-enter="92%">Friday</span>
         <div class="wk-what"><h3 class="m-text-6">Conversation clubs</h3><p class="m-text">One table per language at Café Lindo on Call Lane, from six. Teachers drop in; nobody corrects you unless you ask.</p></div>
         <div class="wk-photo"><img src="https://images.unsplash.com/photo-1777464320942-4f080badb8c4?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8ZnJpZW5kcyUyMHRhbGtpbmclMjBvdmVyJTIwY29mZmVlJTIwdGFibGV8ZW58MXwxfHx8MTc5MTQxMzkyNHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="Two women talking at a café counter" width="5591" height="7455" loading="lazy"></div>
       </li>
       <li class="wk-day">
-        <span class="m-tag-2 wk-pill" data-8b-motion="pop" data-8b-enter="92%">Saturday</span>
+        <span class="m-tag-2 wk-pill" data-site-motion="pop" data-site-enter="92%">Saturday</span>
         <div class="wk-what"><h3 class="m-text-6">Market walk</h3><p class="m-text">Ten till twelve at Kirkgate Market, shopping and haggling in the language you are learning.</p></div>
         <div class="wk-photo"><img src="https://images.unsplash.com/photo-1760992004049-b45d85564e39?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8cGVvcGxlJTIwY2hhdHRpbmclMjBhdCUyMG1hcmtldCUyMHN0YWxsfGVufDF8MXx8fDE3OTE0MTM5MjV8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;q=60" alt="Three people chatting at an outdoor market stall" width="1826" height="2739" loading="lazy"></div>
       </li>
       <li class="wk-day">
-        <span class="m-tag-2 wk-pill" data-8b-motion="pop" data-8b-enter="92%">Online</span>
+        <span class="m-tag-2 wk-pill" data-site-motion="pop" data-site-enter="92%">Online</span>
         <div class="wk-what"><h3 class="m-text-6">Any evening, from home</h3><p class="m-text">Every class streams, so a late shift or a sick child does not cost you the lesson.</p></div>
       </li>
     </ul>
   </div>
 </section>
 <!-- trial: a panel with a heap of coloured shapes, a heading, a sentence and a Book a free class button (demo: sit in on a real class before you pay) (animation: scene:trial-pile) -->
-<section id="trial" data-8b-section="trial" aria-labelledby="trial-title">
+<section id="trial" data-site-section="trial" aria-labelledby="trial-title">
   <div class="wrap">
-    <div class="tr-panel" data-8b-box="trial-panel@section">
+    <div class="tr-panel" data-site-box="trial-panel@section">
       <div class="tr-pile" aria-hidden="true">
         <div class="tr-piece tr-piece--bowl"><span class="m-shape-2"></span></div>
-        <div class="tr-piece tr-piece--flower" data-8b-box="trial-piece"><svg class="m-shape-3" viewBox="0 0 100 100"><use href="#shape-scallop"/></svg></div>
-        <div class="tr-piece tr-piece--ring" data-8b-box="trial-piece"><span class="m-shape-6 tr-ring"></span></div>
-        <div class="tr-piece tr-piece--bars" data-8b-box="trial-piece"><span class="m-shape tr-bars"><i></i><i></i><i></i></span></div>
-        <div class="tr-piece tr-piece--rect" data-8b-box="trial-piece"><span class="tr-rect"></span></div>
-        <div class="tr-piece tr-piece--star" data-8b-box="trial-piece"><span class="m-shape-5"></span></div>
-        <div class="tr-piece tr-piece--play" data-8b-box="trial-piece"><span class="m-shape tr-play"></span></div>
+        <div class="tr-piece tr-piece--flower" data-site-box="trial-piece"><svg class="m-shape-3" viewBox="0 0 100 100"><use href="#shape-scallop"/></svg></div>
+        <div class="tr-piece tr-piece--ring" data-site-box="trial-piece"><span class="m-shape-6 tr-ring"></span></div>
+        <div class="tr-piece tr-piece--bars" data-site-box="trial-piece"><span class="m-shape tr-bars"><i></i><i></i><i></i></span></div>
+        <div class="tr-piece tr-piece--rect" data-site-box="trial-piece"><span class="tr-rect"></span></div>
+        <div class="tr-piece tr-piece--star" data-site-box="trial-piece"><span class="m-shape-5"></span></div>
+        <div class="tr-piece tr-piece--play" data-site-box="trial-piece"><span class="m-shape tr-play"></span></div>
       </div>
       <div class="tr-copy">
         <h2 class="m-text-3" id="trial-title">Sit in on a real class before you pay a penny</h2>
         <p class="m-text">Pick a language and an evening. You join a group that is already running, say a few things, and decide afterwards.</p>
-        <a data-8b-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Free%20class"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a data-site-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Free%20class"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
 <!-- prices: three price rows, each with a shape, a name, a line, a price and a button (demo: Group course £260, Private lessons £38 an hour, Club pass £45 a term) -->
-<section id="prices" data-8b-section="prices" aria-labelledby="prices-title">
+<section id="prices" data-site-section="prices" aria-labelledby="prices-title">
   <div class="wrap">
-    <div class="pr-head" data-8b-motion="rise" data-8b-enter="90%">
+    <div class="pr-head" data-site-motion="rise" data-site-enter="90%">
       <h2 class="m-text-3" id="prices-title">Three ways in</h2>
       <p class="m-text">Prices include materials. Pay per course or per hour, and switch between them whenever your weeks change.</p>
     </div>
-    <ul class="pr-list" data-8b-items>
-      <li class="pr-row" data-8b-motion="rise" data-8b-enter="90%">
-        <span class="pr-cap" aria-hidden="true"><span class="m-shape-2" data-8b-motion="pop" data-8b-enter="92%"></span></span>
+    <ul class="pr-list" data-site-items>
+      <li class="pr-row" data-site-motion="rise" data-site-enter="90%">
+        <span class="pr-cap" aria-hidden="true"><span class="m-shape-2" data-site-motion="pop" data-site-enter="92%"></span></span>
         <div class="pr-what"><h3 class="m-text-6">Group course</h3><p class="m-text-7">Ten weeks, two evenings a week, six people, all materials.</p></div>
         <p class="pr-price"><span class="m-text-3 pr-amount">£260</span><span class="m-text-7">a course</span></p>
-        <a data-8b-placeholder="email" class="m-btn-2" href="mailto:hello@saylo.example?subject=Group%20course">Book a place</a>
+        <a data-site-placeholder="email" class="m-btn-2" href="mailto:hello@saylo.example?subject=Group%20course">Book a place</a>
       </li>
-      <li class="pr-row" data-8b-motion="rise" data-8b-enter="90%">
-        <span class="pr-cap" aria-hidden="true"><span class="pr-cap__pop" data-8b-motion="pop" data-8b-enter="92%"><svg class="m-shape-3" viewBox="0 0 100 100"><use href="#shape-scallop"/></svg></span></span>
+      <li class="pr-row" data-site-motion="rise" data-site-enter="90%">
+        <span class="pr-cap" aria-hidden="true"><span class="pr-cap__pop" data-site-motion="pop" data-site-enter="92%"><svg class="m-shape-3" viewBox="0 0 100 100"><use href="#shape-scallop"/></svg></span></span>
         <div class="pr-what"><h3 class="m-text-6">Private lessons</h3><p class="m-text-7">One to one, at the hours you choose, in the school or online.</p></div>
         <p class="pr-price"><span class="m-text-3 pr-amount">£38</span><span class="m-text-7">an hour</span></p>
-        <a data-8b-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Private%20lessons"><span class="m-btn__label">Book a lesson</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+        <a data-site-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Private%20lessons"><span class="m-btn__label">Book a lesson</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
       </li>
-      <li class="pr-row" data-8b-motion="rise" data-8b-enter="90%">
-        <span class="pr-cap" aria-hidden="true"><span class="m-shape-4" data-8b-motion="pop" data-8b-enter="92%"></span></span>
+      <li class="pr-row" data-site-motion="rise" data-site-enter="90%">
+        <span class="pr-cap" aria-hidden="true"><span class="m-shape-4" data-site-motion="pop" data-site-enter="92%"></span></span>
         <div class="pr-what"><h3 class="m-text-6">Club pass</h3><p class="m-text-7">Every Friday club and Saturday walk for a term, in any language.</p></div>
         <p class="pr-price"><span class="m-text-3 pr-amount">£45</span><span class="m-text-7">a term</span></p>
-        <a data-8b-placeholder="email" class="m-btn-2" href="mailto:hello@saylo.example?subject=Club%20pass">Get a pass</a>
+        <a data-site-placeholder="email" class="m-btn-2" href="mailto:hello@saylo.example?subject=Club%20pass">Get a pass</a>
       </li>
     </ul>
   </div>
 </section>
 
 <!-- testimonials: a pinned chat thread of five student sayings, each a face, a line in the language and its English meaning (demo: Spanish, Italian, French, Portuguese, German) (animation: scene:overheard-thread) -->
-<section id="overheard" data-8b-section="testimonials" aria-labelledby="overheard-title">
+<section id="overheard" data-site-section="testimonials" aria-labelledby="overheard-title">
   <div class="oh-stage-room"><div class="oh-stage">
     <div class="wrap oh-grid">
       <div class="oh-head">
         <h2 class="m-text-3" id="overheard-title">Overheard at Saylo</h2>
         <p class="m-text-7">Things our students said out loud, in the language they were learning, and what they meant by them.</p>
       </div>
-      <div class="oh-window" data-8b-box="overheard-window">
-        <ol class="oh-thread" data-8b-items data-8b-fixed="5" data-8b-box="overheard-thread">
+      <div class="oh-window" data-site-box="overheard-window">
+        <ol class="oh-thread" data-site-items data-site-fixed="5" data-site-box="overheard-thread">
           <li class="oh-line">
             <div class="oh-face"><img src="https://images.unsplash.com/photo-1713546232252-2d77e979ba40?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8OHx8d29tYW4lMjBwb3J0cmFpdCUyMHBpbmslMjBiYWNrZHJvcCUyMHNtaWxpbmd8ZW58MXwxfHx8MTc5MTQxMzg3NXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=80&amp;q=60" alt="Hannah" width="5464" height="8192" loading="lazy"></div>
             <figure class="oh-bubble">
@@ -962,14 +955,14 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- faq: five questions and answers as native <details> rows beside a heading with three popping shapes -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="wrap fq-grid">
-    <div class="fq-head" data-8b-motion="rise" data-8b-enter="90%">
+    <div class="fq-head" data-site-motion="rise" data-site-enter="90%">
       <h2 class="m-text-3" id="faq-title">Questions people ask before the first class</h2>
       <p class="m-text-7">Anything else, ask us at the front desk or on the phone.</p>
-      <div class="fq-shapes" aria-hidden="true"><span class="m-shape" data-8b-motion="pop" data-8b-enter="92%"></span><span class="m-shape-2" data-8b-motion="pop" data-8b-enter="92%"></span><span class="m-shape-4" data-8b-motion="pop" data-8b-enter="92%"></span></div>
+      <div class="fq-shapes" aria-hidden="true"><span class="m-shape" data-site-motion="pop" data-site-enter="92%"></span><span class="m-shape-2" data-site-motion="pop" data-site-enter="92%"></span><span class="m-shape-4" data-site-motion="pop" data-site-enter="92%"></span></div>
     </div>
-    <div class="fq-list" data-8b-items>
+    <div class="fq-list" data-site-items>
       <details class="fq-item">
         <summary><span class="m-text-6">I have never learned a language. Where do I start?</span><span class="fq-plus" aria-hidden="true"></span></summary>
         <p class="m-text">At a free class. You sit in on a beginners’ group, the teacher hears you say a few things, and we suggest a level and an evening that suits you.</p>
@@ -995,21 +988,21 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </section>
 
 <!-- contact: a speech bubble with a closing statement and a Book a free class button, then four details (visit, call, write, front desk hours) (animation: scene:contact-bubble) -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <div class="wrap">
     <div class="ct-bubble">
       <div class="ct-ground" aria-hidden="true"></div>
       <span class="ct-tail" aria-hidden="true"></span>
-      <span class="m-shape-4 ct-spark ct-spark--a" aria-hidden="true" data-8b-motion="pop" data-8b-enter="92%"></span>
-      <span class="m-shape ct-spark ct-spark--b" aria-hidden="true" data-8b-motion="pop" data-8b-enter="92%"></span>
-      <span class="m-shape-5 ct-spark ct-spark--c" aria-hidden="true" data-8b-motion="pop" data-8b-enter="92%"></span>
-      <h2 class="m-text-5 ct-statement" id="contact-title" data-8b-motion="inkFill">Say your first sentence in a new language this week, <span class="m-text-5__tail" data-8b-split="words">in a room of six people who are trying too.</span></h2>
-      <a data-8b-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Free%20class"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
+      <span class="m-shape-4 ct-spark ct-spark--a" aria-hidden="true" data-site-motion="pop" data-site-enter="92%"></span>
+      <span class="m-shape ct-spark ct-spark--b" aria-hidden="true" data-site-motion="pop" data-site-enter="92%"></span>
+      <span class="m-shape-5 ct-spark ct-spark--c" aria-hidden="true" data-site-motion="pop" data-site-enter="92%"></span>
+      <h2 class="m-text-5 ct-statement" id="contact-title" data-site-motion="inkFill">Say your first sentence in a new language this week, <span class="m-text-5__tail" data-site-split="words">in a room of six people who are trying too.</span></h2>
+      <a data-site-placeholder="email" class="m-btn" href="mailto:hello@saylo.example?subject=Free%20class"><span class="m-btn__label">Book a free class</span><svg class="m-btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a>
     </div>
-    <dl class="ct-details" data-8b-items>
+    <dl class="ct-details" data-site-items>
       <div><dt class="m-text-4">Visit</dt><dd class="m-text">1 Example Street, Leeds LS1 0AA, two minutes from the station</dd></div>
-      <div><dt class="m-text-4">Call</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link-2" href="tel:+441130000000">0113 000 0000</a></dd></div>
-      <div><dt class="m-text-4">Write</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link-2" href="mailto:hello@saylo.example">hello@saylo.example</a></dd></div>
+      <div><dt class="m-text-4">Call</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link-2" href="tel:+441130000000">0113 000 0000</a></dd></div>
+      <div><dt class="m-text-4">Write</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link-2" href="mailto:hello@saylo.example">hello@saylo.example</a></dd></div>
       <div><dt class="m-text-4">Front desk</dt><dd class="m-text">Mon to Thu 10:00–21:30, Fri 10:00–18:00, Sat 10:00–13:00</dd></div>
     </dl>
   </div>
@@ -1018,25 +1011,25 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 </main>
 
 <!-- footer: a row with two links, the three-bar mark and wordmark, two links, then the school's address and three social buttons -->
-<footer id="footer" data-8b-section="footer">
+<footer id="footer" data-site-section="footer">
   <div class="wrap">
     <div class="foot-top">
       <ul class="foot-links">
         <li><a class="m-link" href="#languages">Languages</a></li>
         <li><a class="m-link" href="#levels">Levels</a></li>
       </ul>
-      <a class="foot-logo" href="#languages" aria-label="Saylo, back to the top"><span class="foot-logo__mark" aria-hidden="true" data-8b-motion="pop" data-8b-enter="92%"><i></i><i></i><i></i></span><span class="foot-logo__word">Saylo</span></a>
+      <a class="foot-logo" href="#languages" aria-label="Saylo, back to the top"><span class="foot-logo__mark" aria-hidden="true" data-site-motion="pop" data-site-enter="92%"><i></i><i></i><i></i></span><span class="foot-logo__word">Saylo</span></a>
       <ul class="foot-links foot-links--end">
         <li><a class="m-link" href="#prices">Prices</a></li>
         <li><a class="m-link" href="#contact">Contact</a></li>
       </ul>
     </div>
     <div class="foot-bottom">
-      <p class="m-text-7">Saylo Language School, 1 Example Street, Leeds LS1 0AA · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+      <p class="m-text-7">Saylo Language School, 1 Example Street, Leeds LS1 0AA</p>
       <ul class="foot-social">
-        <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.instagram.com/">Instagram</a></li>
-        <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.facebook.com/">Facebook</a></li>
-        <li><a data-8b-placeholder="social" class="m-btn-3" href="https://www.youtube.com/">YouTube</a></li>
+        <li><a data-site-placeholder="social" class="m-btn-3" href="https://www.instagram.com/">Instagram</a></li>
+        <li><a data-site-placeholder="social" class="m-btn-3" href="https://www.facebook.com/">Facebook</a></li>
+        <li><a data-site-placeholder="social" class="m-btn-3" href="https://www.youtube.com/">YouTube</a></li>
       </ul>
     </div>
   </div>
@@ -1046,14 +1039,14 @@ html { --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.
 
 
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1068,17 +1061,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1096,15 +1089,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1144,8 +1137,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1157,11 +1150,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1208,22 +1201,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1234,10 +1227,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1246,14 +1239,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
